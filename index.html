@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shine Dance Addis Ababa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+    a { color: #e11d48; text-decoration: none; }
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1504609813442-a8924e83f76e');
+      background-size: cover;
+      background-position: center;
+    }
+    header h1 { font-size: 3rem; color: #e11d48; }
+    header p { max-width: 600px; color: #ddd; margin: 20px 0; }
+    .btns button { padding: 12px 24px; margin: 10px; border-radius: 30px; border: none; cursor: pointer; font-size: 1rem; }
+    .primary { background: #e11d48; color: #fff; }
+    .secondary { background: transparent; border: 2px solid #e11d48; color: #e11d48; }
+    section { padding: 80px 20px; max-width: 1100px; margin: auto; }
+    section h2 { text-align: center; color: #e11d48; margin-bottom: 40px; font-size: 2.2rem; }
+    .about p { text-align: center; color: #ccc; max-width: 800px; margin: auto; font-size: 1.1rem; }
+    .classes { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: #111; padding: 30px; border-radius: 20px; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-10px); }
+    .card h3 { color: #f43f5e; margin-bottom: 10px; }
+
+    /* Stylish Table */
+    .schedule { text-align: center; color: #ccc; }
+    .schedule table {
+      margin: auto;
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 800px;
+      background: #111;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(225,29,72,0.5);
+    }
+    .schedule th, .schedule td {
+      padding: 15px;
+      border-bottom: 1px solid #e11d48;
+    }
+    .schedule th {
+      background: #e11d48;
+      color: #fff;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .schedule tr:nth-child(even) { background: #1a1a1a; }
+    .schedule tr:hover { background: #2c0f1c; transform: scale(1.02); transition: 0.3s; }
+
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+    .gallery img { width: 100%; border-radius: 10px; }
+    footer { background: #111; text-align: center; padding: 20px; color: #666; }
+    .whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: #fff; border-radius: 50%; width: 60px; height: 60px; display: flex; justify-content: center; align-items: center; font-size: 2rem; cursor: pointer; z-index: 1000; }
+    @media (max-width: 600px) { header h1 { font-size: 2.2rem; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Shine Dance Addis Ababa</h1>
+  <p>Feel the rhythm. Express your passion. Learn Salsa, Bachata & Kizomba with confidence and style.</p>
+  <div class="btns">
+    <button class="primary" onclick="scrollToSection('contact')">Join a Class</button>
+    <button class="secondary" onclick="scrollToSection('classes')">View Classes</button>
+  </div>
+</header>
+
+<section class="about">
+  <h2>About the Instructor</h2>
+  <p>Elias Fissha Taddese is a professional dance instructor and founder of Shine Dance Addis Ababa. Based in Bole (Japan), Addis Ababa, he brings passion, discipline, and joy to every class. His teaching style is friendly, energetic, and welcoming for all levels.</p>
+</section>
+
+<section id="classes">
+  <h2>Our Classes</h2>
+  <div class="classes">
+    <div class="card"><h3>Salsa</h3><p>Build strong fundamentals, musicality, and partner connection from beginner to advanced.</p></div>
+    <div class="card"><h3>Bachata</h3><p>Smooth, romantic movements with modern and traditional Bachata styles.</p></div>
+    <div class="card"><h3>Kizomba</h3><p>Deep connection, flow, and Afro-Latin rhythm mastery.</p></div>
+  </div>
+</section>
+
+<section class="schedule">
+  <h2>Class Schedule</h2>
+  <table>
+    <tr><th>Day</th><th>Class</th><th>Location</th><th>Time</th></tr>
+    <tr><td>Tuesday</td><td>Salsa</td><td>Bole Homes Branch</td><td>6:00 PM - 7:30 PM</td></tr>
+    <tr><td>Wednesday</td><td>Kizomba</td><td>Berlin Addis Bar & Restaurant</td><td>7:30 PM - 8:30 PM</td></tr>
+    <tr><td>Thursday</td><td>Salsa</td><td>Bole Homes Branch</td><td>6:00 PM - 7:30 PM</td></tr>
+    <tr><td>Saturday</td><td>Bachata</td><td>Mood Addis</td><td>5:00 PM - 6:00 PM</td></tr>
+    <tr><td>Saturday</td><td>Salsa</td><td>Mood Addis</td><td>6:00 PM - 7:00 PM</td></tr>
+    <tr><td>Sunday</td><td>Bachata</td><td>Mood Addis</td><td>5:00 PM - 6:00 PM</td></tr>
+    <tr><td>Sunday</td><td>Salsa</td><td>Mood Addis</td><td>6:00 PM - 7:00 PM</td></tr>
+  </table>
+</section>
+
+<section class="gallery">
+  <h2>Photo Gallery</h2>
+  <iframe src="https://www.instagram.com/shin_addis_dancestudio/embed" style="border:none;width:100%;height:500px;"></iframe>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact & Registration</h2>
+  <div>📞 Phone / WhatsApp: <strong>+251 91 305 9946</strong></div>
+  <div>📧 Email: <strong>sbk.shine@gmail.com</strong></div>
+  <div>📸 Instagram: <a href="https://instagram.com/shine_addis_dancestudio" target="_blank">@shine_addis_dancestudio</a></div>
+  <div>📍 Location: <a href="https://maps.app.goo.gl/Ey2EfKmYFJGpcXo8A" target="_blank">Bole (Japan), Addis Ababa, Ethiopia</a></div>
+  <h3>Register / Book a Class</h3>
+  <form action="https://formspree.io/f/yourformid" method="POST" style="max-width:500px;margin:auto;">
+    <input type="text" name="name" placeholder="Your Name" required style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:none;">
+    <input type="email" name="email" placeholder="Your Email" required style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:none;">
+    <input type="text" name="class" placeholder="Class Interested" required style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:none;">
+    <button type="submit" class="primary" style="width:100%;padding:12px;border-radius:8px;border:none;margin-top:10px;">Submit</button>
+  </form>
+</section>
+
+<footer>© 2026 Shine Dance Addis Ababa. All rights reserved.</footer>
+<div class="whatsapp" onclick="window.open('https://wa.me/251913059946','_blank')">💬</div>
+<script>function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}</script>
+</body>
+</html>
